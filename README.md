@@ -2,7 +2,7 @@
 
 A full-stack app that takes a web page URL, scrapes its main text and uses a **free AI API** (Groq or Google Gemini) to produce a short summary: a TL;DR plus key points.
 
-**Live demo:** _LIVE_URL_
+**Live demo:** https://ai-web-summarizer-rho.vercel.app
 
 ![Stack](https://img.shields.io/badge/frontend-React%20%2B%20Vite-61dafb) ![Stack](https://img.shields.io/badge/backend-Python%20FastAPI-009688) ![AI](https://img.shields.io/badge/AI-Groq%20%7C%20Gemini-4f46e5)
 
