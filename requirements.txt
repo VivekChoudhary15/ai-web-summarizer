@@ -1,0 +1,6 @@
+# Used by Vercel to install the Python function's dependencies.
+# Keep in sync with backend/requirements.txt.
+fastapi==0.115.6
+requests==2.32.3
+beautifulsoup4==4.12.3
+python-dotenv==1.0.1
